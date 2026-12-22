@@ -1,0 +1,11 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+.text{
+  color:rgb(119, 74, 74);
+  background-color: rgb(161, 170, 170);
+}
+
